@@ -1,9 +1,9 @@
 format=1
-version=1.3.4
+version=1.3.5
 channel=stable
 min_loader=1.0.2
 disabled=0
-file=Mint_vmp_protected.dll|26247680|b4c567b3f166f0db0495c01f49c02b79e6186020b3656bc12d378db0b6d1e747|https://github.com/sanches9111/mint-updates/releases/download/v1.3.4/Mint_vmp_protected.dll
-file=anime.vtex_c|5669078|12a47f6588fe00a7b82b31752ec440f63430cf2052cabfebe9104a10d15ae0d1|https://github.com/sanches9111/mint-updates/releases/download/v1.3.4/anime.vtex_c
-file=mint_loader.exe|9626112|e47477580f7b5e3765d20a674126aee1f87910ae2176f846a93161c8b3b81760|https://github.com/sanches9111/mint-updates/releases/download/v1.3.4/mint_loader.exe
-sig=a72a1e495980209eaeb55b2471796636ba22e998be4fedadafc9de3a6af31c0f43c870d72eb92397e0be1c8d411651678fbd0aab8be9b8a5740fe16f51d8d4c8
+file=Mint_vmp_protected.dll|26341376|c1294a886253bff6a67fbbc1f26418b526a1a6e1f3afa5023b0f09f963e518c1|https://github.com/sanches9111/mint-updates/releases/download/v1.3.5/Mint_vmp_protected.dll
+file=anime.vtex_c|5669078|12a47f6588fe00a7b82b31752ec440f63430cf2052cabfebe9104a10d15ae0d1|https://github.com/sanches9111/mint-updates/releases/download/v1.3.5/anime.vtex_c
+file=mint_loader.exe|9633280|a32265b2175fcee72618631943929559af4059fbe0c0d9db5eeaa93a4a8174b3|https://github.com/sanches9111/mint-updates/releases/download/v1.3.5/mint_loader.exe
+sig=52cb71c22f1e917ccf8da8243e33c337b94bb0842644a0c32c12bc60c130a4797d16b7283fdf2a6b1d0d7566eaee97fbe3a16915d3f1fe2dea2a1f6f57c49d20
